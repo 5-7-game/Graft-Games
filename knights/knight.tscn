@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c8sefi6e3otxd"]
+
+[ext_resource type="Script" uid="uid://do5twj1t11ltt" path="res://knights/knight.gd" id="1_iixxs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
+
+[node name="player" type="CharacterBody2D" unique_id=672541118]
+texture_filter = 1
+motion_mode = 1
+script = ExtResource("1_iixxs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1698050061]
+shape = SubResource("RectangleShape2D_onrkg")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1962007877]
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+
+[node name="left_arm" type="Node2D" parent="." unique_id=1283674290]
+
+[node name="right_arm" type="Node2D" parent="." unique_id=214326893]
+
+[node name="chest" type="Node2D" parent="." unique_id=1724499499]
+
+[node name="left_leg" type="Node2D" parent="." unique_id=90559900]
+
+[node name="right_leg" type="Node2D" parent="." unique_id=856925418]

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://jsjqh3axwe44"]
+
+[ext_resource type="Script" uid="uid://cggprw0wtg6mv" path="res://graftery.gd" id="1_4rkh8"]
+[ext_resource type="PackedScene" uid="uid://dfbfgvak4ycyi" path="res://arms/arm.tscn" id="1_8yur5"]
+
+[node name="graftery" type="Node2D" unique_id=1364157917]
+script = ExtResource("1_4rkh8")
+
+[node name="player_pos" type="Marker2D" parent="." unique_id=1859889053]
+position = Vector2(111, 132)
+
+[node name="arms" type="Node2D" parent="." unique_id=1361411]
+position = Vector2(187, 0)
+
+[node name="arm4" parent="arms" unique_id=1425083182 instance=ExtResource("1_8yur5")]
+position = Vector2(-1, 71)
+
+[node name="arm2" parent="arms" unique_id=1217200177 instance=ExtResource("1_8yur5")]
+position = Vector2(0, 21)
+
+[node name="arm" parent="arms" unique_id=1873523241 instance=ExtResource("1_8yur5")]
+
+[node name="arm3" parent="arms" unique_id=1723748734 instance=ExtResource("1_8yur5")]
+position = Vector2(-1, 46)
